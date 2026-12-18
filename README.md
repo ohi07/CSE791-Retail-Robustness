@@ -1,8 +1,7 @@
 # CSE791 — Retail SKU Classification Robustness
 
-**Originally: CSE791 Group 09 · Computer Vision · BRAC University**
-
-**Current maintainer:** [Abdur Rahman Ohi (@ohi07)](https://github.com/ohi07). **Status:** Independently continued project (December 2026 onward). Earlier coursework material was prepared under Group 09; prior contributions and historical commits are preserved.
+**Researcher:** [Abdur Rahman Ohi (@ohi07)](https://github.com/ohi07)  
+**Affiliation:** Department of Computer Science and Engineering, BRAC University
 
 **Research topic:** Evaluating Targeted Data Augmentation for Robust Retail Product Classification Under Image Degradation.
 
@@ -65,18 +64,16 @@ Raw summary: [results/summary_all_severities.csv](results/summary_all_severities
 
 ## Reproducing locally
 
-The original Python scripts and individual run records are preserved in the repository under `src/` and `results/<policy>/seed_<seed>/` without altering their contents. Do not substitute a rewritten training implementation for the one used to generate these measurements.
+Training and data-preparation scripts are in `src/`; the recorded experiments are under `results/<policy>/seed_<seed>/`. Reproduction details are available in [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md).
 
-Dataset images, `.venv`, model checkpoints, raw PDFs, and temporary caches **must not be committed**. See [the ignore rules](.gitignore) and [reproducibility notes](docs/REPRODUCIBILITY.md).
+Dataset images, `.venv`, model checkpoints, and temporary caches are excluded via [.gitignore](.gitignore).
 
-This research dataset is supplied by a third party; check its original non-commercial/research terms before reuse or redistribution. **No dataset images are distributed here.**
+Products-10K images are not redistributed in this repository; access the source dataset under its applicable terms.
 
 ## Scope and limitations
 
 This is a **fixed small-subset retail SKU pilot**, not an FMCG or full Products-10K benchmark. Test-set performance and robust statistical superiority have not been established. The three random-seed training outcomes share one fixed validation split; there is substantial uncertainty due to sample size and class selection.
 
-## Attribution
+## Researcher
 
-**Current maintainer:** Abdur Rahman Ohi (@ohi07). This work began as a **CSE791 Group 09** proposal and is now being developed independently. The change in project membership does not retroactively determine authorship of earlier coursework or scholarly work; substantive previous contributions should remain acknowledged as appropriate. Research records were compiled for coursework; human verification and final scholarly editing remain necessary.
-
-For the transition checklist, see [docs/SOLO_CONTINUATION.md](docs/SOLO_CONTINUATION.md).
+**Abdur Rahman Ohi** · [GitHub @ohi07](https://github.com/ohi07) · BRAC University
