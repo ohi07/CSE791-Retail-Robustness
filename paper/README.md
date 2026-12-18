@@ -1,6 +1,6 @@
 # CSE791 Group 09 — ACM Midterm Research Proposal
 
-This directory contains the editable LaTeX manuscript and the compiled midterm proposal for **CSE791 Research Methodology and Seminar, Group 09 (Computer Vision), BRAC University**.
+This directory preserves the editable LaTeX manuscript and compiled midterm proposal originally prepared for **CSE791 Research Methodology and Seminar, Group 09 (Computer Vision), BRAC University**. The research repository is now maintained independently by **Abdur Rahman Ohi (@ohi07)**. The manuscript's historical two-author byline is pending a contribution and course-submission review; do not assume it is the correct byline for future submissions.
 
 **Study:** Evaluating Targeted Data Augmentation for Robust Retail Product Classification Under Image Degradation.
 
@@ -40,7 +40,7 @@ Detailed methodology, source scripts, dataset audit and per-run metrics are in t
 ## Submission review checklist
 
 - [ ] Validate each bibliography record against the publisher or proceedings and confirm the minimum **20 peer-reviewed references**. Do not count a preprint as peer-reviewed solely because it appears in the bibliography.
-- [ ] Review the actual contributions and student details for both group members.
+- [ ] Confirm the current course submission arrangement with the instructor and determine appropriate manuscript authorship from actual contributions; preserve historical credit where earned.
 - [ ] Follow the course's academic-integrity / AI-use disclosure rules.
 - [ ] Confirm the ACM page limit and that the literature matrix/search log are included as instructed.
 - [ ] Ensure the manuscript and slides consistently label the results **preliminary validation results**, not final test results.
