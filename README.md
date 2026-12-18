@@ -1,6 +1,8 @@
 # CSE791 — Retail SKU Classification Robustness
 
-**Group 09 · Computer Vision · BRAC University**
+**Originally: CSE791 Group 09 · Computer Vision · BRAC University**
+
+**Current maintainer:** [Abdur Rahman Ohi (@ohi07)](https://github.com/ohi07). **Status:** Independently continued project (December 2026 onward). Earlier coursework material was prepared under Group 09; prior contributions and historical commits are preserved.
 
 **Research topic:** Evaluating Targeted Data Augmentation for Robust Retail Product Classification Under Image Degradation.
 
@@ -63,7 +65,7 @@ Raw summary: [results/summary_all_severities.csv](results/summary_all_severities
 
 ## Reproducing locally
 
-The actual Python scripts and individual run records reside in the group's local project and should be committed under `src/` and `results/<policy>/seed_<seed>/` without altering their contents. Do not substitute a rewritten training implementation for the one used to generate these measurements.
+The original Python scripts and individual run records are preserved in the repository under `src/` and `results/<policy>/seed_<seed>/` without altering their contents. Do not substitute a rewritten training implementation for the one used to generate these measurements.
 
 Dataset images, `.venv`, model checkpoints, raw PDFs, and temporary caches **must not be committed**. See [the ignore rules](.gitignore) and [reproducibility notes](docs/REPRODUCIBILITY.md).
 
@@ -75,4 +77,6 @@ This is a **fixed small-subset retail SKU pilot**, not an FMCG or full Products-
 
 ## Attribution
 
-CSE791 Research Methodology and Seminar, **Group 09 — Computer Vision**. Research records were reviewed and compiled for coursework; human verification and final scholarly editing remain necessary.
+**Current maintainer:** Abdur Rahman Ohi (@ohi07). This work began as a **CSE791 Group 09** proposal and is now being developed independently. The change in project membership does not retroactively determine authorship of earlier coursework or scholarly work; substantive previous contributions should remain acknowledged as appropriate. Research records were compiled for coursework; human verification and final scholarly editing remain necessary.
+
+For the transition checklist, see [docs/SOLO_CONTINUATION.md](docs/SOLO_CONTINUATION.md).
