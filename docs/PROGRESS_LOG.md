@@ -1,4 +1,4 @@
-# Research Progress — Group 09
+# Research Progress
 
 **Recorded date:** 2026-11-24
 
@@ -21,4 +21,4 @@
 
 Across three training seeds, targeted augmentation has the largest mean advantage over generic augmentation under severe blur (+12.063 percentage points), but does not show superiority on severe occlusion (−0.317 pp) and incurs a slight decrease in clean validation accuracy (−0.952 pp). Small sample size and a fixed partition limit broad claims.
 
-**Course:** CSE791 · **Group:** 09 · **Scope:** retail SKU classification pilot (not packaged-grocery-only).
+**Project:** CSE791 Retail SKU Robustness · **Scope:** retail SKU classification pilot (not packaged-grocery-only).
