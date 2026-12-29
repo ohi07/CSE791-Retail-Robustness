@@ -62,6 +62,10 @@ Raw summary: [results/summary_all_severities.csv](results/summary_all_severities
 - [ ] Expand to a coherent, larger SKU sample and/or real-world smartphone images
 - [ ] Final ACM manuscript and release review
 
+## Apple Silicon (M1/M2/M3/M4)
+
+For native macOS MPS training and setup, see [Mac setup guide](docs/MAC_SETUP.md). The original CUDA training code and historical validation results are preserved; the Mac training entrypoint is `src/train_pilot_mac.py`.
+
 ## Reproducing locally
 
 Training and data-preparation scripts are in `src/`; the recorded experiments are under `results/<policy>/seed_<seed>/`. Reproduction details are available in [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md).
