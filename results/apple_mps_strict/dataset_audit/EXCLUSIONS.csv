@@ -1,0 +1,29 @@
+path,reason
+images/train/2885/train_2885_0037.jpg,Candidate component intersects validation
+images/train/2929/train_2929_0003.jpg,Candidate component intersects original test
+images/train/2929/train_2929_0005.jpg,Candidate component intersects original test
+images/train/2929/train_2929_0015.jpg,Candidate component intersects original test
+images/train/2929/train_2929_0017.jpg,Candidate component intersects original test
+images/train/2929/train_2929_0019.jpg,Candidate component intersects original test
+images/train/2929/train_2929_0021.jpg,Candidate component intersects original test
+images/train/2937/train_2937_0002.jpg,Candidate component intersects validation
+images/train/2937/train_2937_0041.jpg,Candidate component intersects validation
+images/train/7592/train_7592_0003.jpg,Candidate component intersects original test
+images/train/7592/train_7592_0006.jpg,Candidate component intersects validation
+images/train/7592/train_7592_0007.jpg,Candidate component intersects original test
+images/train/7592/train_7592_0009.jpg,Candidate component intersects original test
+images/train/7592/train_7592_0010.jpg,Candidate component intersects validation
+images/train/7592/train_7592_0014.jpg,Candidate component intersects original test
+images/train/7592/train_7592_0019.jpg,Candidate component intersects original test
+images/train/7592/train_7592_0022.jpg,Candidate component intersects original test
+images/train/7964/train_7964_0001.jpg,Candidate component intersects original test
+images/train/7964/train_7964_0008.jpg,Candidate component intersects original test
+images/train/7964/train_7964_0011.jpg,Candidate component intersects original test
+images/train/7964/train_7964_0015.jpg,Candidate component intersects original test
+images/train/8627/train_8627_0008.jpg,Candidate component intersects original test
+images/train/8627/train_8627_0009.jpg,Candidate component intersects original test
+images/val/2929/train_2929_0002.jpg,Candidate component intersects original test
+images/val/2929/train_2929_0011.jpg,Candidate component intersects original test
+images/val/7964/train_7964_0004.jpg,Candidate component intersects original test
+images/val/7964/train_7964_0010.jpg,Candidate component intersects original test
+images/val/7964/train_7964_0021.jpg,Candidate component intersects original test

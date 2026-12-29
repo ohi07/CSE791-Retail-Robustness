@@ -1,0 +1,12 @@
+{
+  "retained": 558,
+  "excluded": 28,
+  "split_counts": {
+    "test": 54,
+    "train": 404,
+    "val": 100
+  },
+  "candidate_groups": 16,
+  "applied": true
+}
+PASS: independent strict dataset prepared; original data unchanged.

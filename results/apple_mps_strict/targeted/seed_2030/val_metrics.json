@@ -1,0 +1,82 @@
+[
+  {
+    "split": "val",
+    "condition": "clean",
+    "severity": 0,
+    "accuracy": 0.97,
+    "macro_f1": 0.973259,
+    "n": 100
+  },
+  {
+    "split": "val",
+    "condition": "blur",
+    "severity": 1,
+    "accuracy": 0.93,
+    "macro_f1": 0.937838,
+    "n": 100
+  },
+  {
+    "split": "val",
+    "condition": "blur",
+    "severity": 2,
+    "accuracy": 0.9,
+    "macro_f1": 0.913482,
+    "n": 100
+  },
+  {
+    "split": "val",
+    "condition": "blur",
+    "severity": 3,
+    "accuracy": 0.81,
+    "macro_f1": 0.826129,
+    "n": 100
+  },
+  {
+    "split": "val",
+    "condition": "low_light",
+    "severity": 1,
+    "accuracy": 0.96,
+    "macro_f1": 0.965106,
+    "n": 100
+  },
+  {
+    "split": "val",
+    "condition": "low_light",
+    "severity": 2,
+    "accuracy": 0.95,
+    "macro_f1": 0.953967,
+    "n": 100
+  },
+  {
+    "split": "val",
+    "condition": "low_light",
+    "severity": 3,
+    "accuracy": 0.96,
+    "macro_f1": 0.965106,
+    "n": 100
+  },
+  {
+    "split": "val",
+    "condition": "occlusion",
+    "severity": 1,
+    "accuracy": 0.93,
+    "macro_f1": 0.934438,
+    "n": 100
+  },
+  {
+    "split": "val",
+    "condition": "occlusion",
+    "severity": 2,
+    "accuracy": 0.87,
+    "macro_f1": 0.881586,
+    "n": 100
+  },
+  {
+    "split": "val",
+    "condition": "occlusion",
+    "severity": 3,
+    "accuracy": 0.78,
+    "macro_f1": 0.793877,
+    "n": 100
+  }
+]

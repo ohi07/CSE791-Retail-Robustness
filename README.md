@@ -58,7 +58,8 @@ Raw summary: [results/summary_all_severities.csv](results/summary_all_severities
 - [x] 3 policies × 3 training seeds; validation corruption analysis
 - [x] Supplementary Apple MPS validation runs (three policies, seed 2030)
 - [x] Cross-split dHash screening and visual candidate review
-- [ ] Execute conservative sensitivity protocol and complete broader label/capture review
+- [x] Execute conservative sensitivity protocol (9 MPS validation runs)
+- [ ] Complete broader label/capture review
 - [ ] Confirm degradation severities against real mobile-camera conditions
 - [ ] Freeze experiment protocol and perform single final test evaluation
 - [ ] Expand to a coherent, larger SKU sample and/or real-world smartphone images
@@ -66,7 +67,7 @@ Raw summary: [results/summary_all_severities.csv](results/summary_all_severities
 
 ## Additional analysis (29 December 2026)
 
-The [Apple MPS validation records](results/apple_mps_2030/README.md) replicate the severe-blur advantage at seed 2030, separately from the CUDA three-seed summary. The [conservative near-duplicate sensitivity protocol](docs/STRICT_PILOT.md) documents 56 cross-split image-pair candidates and an additional 28 planned development exclusions; the strict variant preserves all 54 official test images. Strict training and final test evaluation are pending. No claim of complete near-duplicate or capture-session independence is made.
+The [Apple MPS validation records](results/apple_mps_2030/README.md) replicate the severe-blur advantage at seed 2030, separately from the CUDA three-seed summary. The [conservative near-duplicate sensitivity protocol](docs/STRICT_PILOT.md) documents 56 cross-split image-pair candidates and an additional 28 planned development exclusions; the strict variant preserves all 54 official test images. Strict training is complete: [nine conservative MPS validation runs](results/apple_mps_strict/README.md). The [frozen test protocol](docs/FINAL_TEST_PROTOCOL.md) is ready; final test evaluation is pending. No claim of complete near-duplicate or capture-session independence is made.
 
 ## Apple Silicon (M1/M2/M3/M4)
 
