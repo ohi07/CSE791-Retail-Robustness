@@ -1,0 +1,9 @@
+Data directory: local_pilot_clean
+Classes: 2885, 2929, 2937, 7378, 7488, 7592, 7964, 8424, 8627
+Split counts: {'train': 427, 'val': 105, 'test': 54}
+Train class counts: {'2885': 38, '2929': 47, '2937': 37, '7378': 48, '7488': 61, '7592': 64, '7964': 44, '8424': 45, '8627': 43}
+Val class counts: {'2885': 9, '2929': 12, '2937': 9, '7378': 12, '7488': 15, '7592': 16, '7964': 11, '8424': 11, '8627': 10}
+Test class counts: {'2885': 6, '2929': 6, '2937': 6, '7378': 6, '7488': 6, '7592': 6, '7964': 6, '8424': 6, '8627': 6}
+Exact duplicates reported: 0
+BLOCKS_TRAINING: False
+PASS: verified audit, paths, split counts, class coverage, original test isolation.

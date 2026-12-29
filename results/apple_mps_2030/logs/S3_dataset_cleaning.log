@@ -1,0 +1,57 @@
+
+DATASET REPAIR PREVIEW (original images remain untouched)
+{
+  "original_rows": 734,
+  "retained_rows": 586,
+  "excluded_rows": 148,
+  "retained_skus": [
+    "2885",
+    "2929",
+    "2937",
+    "7378",
+    "7488",
+    "7592",
+    "7964",
+    "8424",
+    "8627"
+  ],
+  "excluded_skus": [
+    "8227",
+    "8631"
+  ],
+  "split_counts": {
+    "test": 54,
+    "train": 427,
+    "val": 105
+  },
+  "excluded_reasons": {
+    "Hold class: exact identical images were labeled as both SKU 8227 and SKU 8631": 146,
+    "Original source TEST retained; duplicate from development set excluded": 1,
+    "Repeated decoded pixels; retained one image in val": 1
+  },
+  "original_BLOCKS_TRAINING": true,
+  "test_images_kept": 54
+}
+
+Copying and validating 586 retained images...
+Validated 100/586 images
+Validated 200/586 images
+Validated 300/586 images
+Validated 400/586 images
+Validated 500/586 images
+
+FINAL CLEAN AUDIT {
+  "classes": 9,
+  "split_counts": {
+    "test": 54,
+    "train": 427,
+    "val": 105
+  },
+  "pixel_duplicate_groups": 0,
+  "BLOCKS_TRAINING": false,
+  "manifest": "local_pilot_clean/manifest.csv",
+  "audit": "local_pilot_clean/audit.json"
+}
+
+SUCCESS: A separate clean dataset copy was prepared. Original local_pilot is unchanged.
+Next: human-check representative labels and near-duplicates, then run baseline using local_pilot_clean\manifest.csv.

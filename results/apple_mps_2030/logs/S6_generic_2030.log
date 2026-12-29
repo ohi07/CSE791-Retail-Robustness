@@ -1,0 +1,20 @@
+Epoch 1/8 train_acc=0.438 val_acc=0.790 val_macro_f1=0.756
+Epoch 2/8 train_acc=0.775 val_acc=0.895 val_macro_f1=0.899
+Epoch 3/8 train_acc=0.864 val_acc=0.943 val_macro_f1=0.950
+Epoch 4/8 train_acc=0.911 val_acc=0.952 val_macro_f1=0.958
+Epoch 5/8 train_acc=0.934 val_acc=0.933 val_macro_f1=0.940
+Epoch 6/8 train_acc=0.960 val_acc=0.962 val_macro_f1=0.967
+Epoch 7/8 train_acc=0.956 val_acc=0.962 val_macro_f1=0.966
+Epoch 8/8 train_acc=0.981 val_acc=0.962 val_macro_f1=0.968
+val: clean severity=0 accuracy=0.962 macro_f1=0.968
+val: blur severity=1 accuracy=0.933 macro_f1=0.938
+val: blur severity=2 accuracy=0.848 macro_f1=0.850
+val: blur severity=3 accuracy=0.705 macro_f1=0.714
+val: low_light severity=1 accuracy=0.943 macro_f1=0.943
+val: low_light severity=2 accuracy=0.924 macro_f1=0.926
+val: low_light severity=3 accuracy=0.924 macro_f1=0.926
+val: occlusion severity=1 accuracy=0.905 macro_f1=0.910
+val: occlusion severity=2 accuracy=0.895 macro_f1=0.898
+val: occlusion severity=3 accuracy=0.819 macro_f1=0.827
+DONE. Results in results_mac/generic/seed_2030
+Official TEST split was NOT evaluated. Keep it sealed until the final comparison.

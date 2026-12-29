@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-29T11:52:30.492781+00:00",
+  "policy": "basic",
+  "epochs": 1,
+  "batch_size": 4,
+  "seed": 2030,
+  "lr": 0.0002,
+  "dataset": "local_pilot_clean",
+  "audit_split_counts": {
+    "test": 54,
+    "train": 427,
+    "val": 105
+  },
+  "classes": [
+    "2885",
+    "2929",
+    "2937",
+    "7378",
+    "7488",
+    "7592",
+    "7964",
+    "8424",
+    "8627"
+  ],
+  "pretrained": true,
+  "device": "mps",
+  "device_name": "Apple MPS",
+  "torch": "2.16.0",
+  "torchvision": "0.29.2",
+  "python": "3.11.18",
+  "final_test_requested": false
+}

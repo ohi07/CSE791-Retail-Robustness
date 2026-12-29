@@ -39,3 +39,8 @@ Thumbs.db
 
 # Local Mac experiment outputs (review metrics before committing)
 results_mac*/
+
+# Local strict dataset, review PDF and unsanitized logs
+local_pilot_strict/
+final_audit/
+/logs/

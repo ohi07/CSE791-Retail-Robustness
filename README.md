@@ -49,18 +49,24 @@ Targeted augmentation improves severe-blur validation accuracy by **12.06 percen
 
 Raw summary: [results/summary_all_severities.csv](results/summary_all_severities.csv).
 
-## Project status (24 November 2026)
+## Project status (updated 29 December 2026)
 
 - [x] Literature review and question definition (draft)
 - [x] Dataset access, metadata audit and visual SKU screening
 - [x] Split-preserving exact-duplicate repair and audit
 - [x] CUDA-ready EfficientNet-B0 pipeline
 - [x] 3 policies × 3 training seeds; validation corruption analysis
-- [ ] Independent label and near-duplicate verification
+- [x] Supplementary Apple MPS validation runs (three policies, seed 2030)
+- [x] Cross-split dHash screening and visual candidate review
+- [ ] Execute conservative sensitivity protocol and complete broader label/capture review
 - [ ] Confirm degradation severities against real mobile-camera conditions
 - [ ] Freeze experiment protocol and perform single final test evaluation
 - [ ] Expand to a coherent, larger SKU sample and/or real-world smartphone images
 - [ ] Final ACM manuscript and release review
+
+## Additional analysis (29 December 2026)
+
+The [Apple MPS validation records](results/apple_mps_2030/README.md) replicate the severe-blur advantage at seed 2030, separately from the CUDA three-seed summary. The [conservative near-duplicate sensitivity protocol](docs/STRICT_PILOT.md) documents 56 cross-split image-pair candidates and an additional 28 planned development exclusions; the strict variant preserves all 54 official test images. Strict training and final test evaluation are pending. No claim of complete near-duplicate or capture-session independence is made.
 
 ## Apple Silicon (M1/M2/M3/M4)
 

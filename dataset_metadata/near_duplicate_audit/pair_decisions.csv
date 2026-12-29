@@ -1,0 +1,57 @@
+pair_id,image_a,image_b,sku_a,sku_b,split_a,split_b,hash_distance,decision,reason
+1,images/train/2885/train_2885_0037.jpg,images/val/2885/train_2885_0009.jpg,2885,2885,train,val,2,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+2,images/test/2929/test_2929_0001.jpg,images/train/2929/train_2929_0015.jpg,2929,2929,test,train,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+3,images/test/2929/test_2929_0001.jpg,images/train/2929/train_2929_0017.jpg,2929,2929,test,train,4,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+4,images/test/2929/test_2929_0001.jpg,images/train/2929/train_2929_0019.jpg,2929,2929,test,train,1,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+5,images/test/2929/test_2929_0002.jpg,images/train/2929/train_2929_0003.jpg,2929,2929,test,train,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+6,images/test/2929/test_2929_0002.jpg,images/train/2929/train_2929_0005.jpg,2929,2929,test,train,2,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+7,images/test/2929/test_2929_0002.jpg,images/val/2929/train_2929_0002.jpg,2929,2929,test,val,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+8,images/test/2929/test_2929_0002.jpg,images/val/2929/train_2929_0011.jpg,2929,2929,test,val,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+9,images/test/2929/test_2929_0003.jpg,images/train/2929/train_2929_0003.jpg,2929,2929,test,train,2,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+10,images/test/2929/test_2929_0003.jpg,images/train/2929/train_2929_0021.jpg,2929,2929,test,train,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+11,images/test/2929/test_2929_0003.jpg,images/val/2929/train_2929_0011.jpg,2929,2929,test,val,2,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+12,images/test/2929/test_2929_0004.jpg,images/train/2929/train_2929_0003.jpg,2929,2929,test,train,2,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+13,images/test/2929/test_2929_0004.jpg,images/val/2929/train_2929_0011.jpg,2929,2929,test,val,4,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+14,images/test/2929/test_2929_0005.jpg,images/train/2929/train_2929_0005.jpg,2929,2929,test,train,3,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+15,images/test/2929/test_2929_0005.jpg,images/train/2929/train_2929_0021.jpg,2929,2929,test,train,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+16,images/test/2929/test_2929_0005.jpg,images/val/2929/train_2929_0002.jpg,2929,2929,test,val,0,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+17,images/test/2929/test_2929_0005.jpg,images/val/2929/train_2929_0011.jpg,2929,2929,test,val,4,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+18,images/test/2929/test_2929_0006.jpg,images/train/2929/train_2929_0005.jpg,2929,2929,test,train,3,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+19,images/test/2929/test_2929_0006.jpg,images/val/2929/train_2929_0002.jpg,2929,2929,test,val,2,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+20,images/test/2929/test_2929_0006.jpg,images/val/2929/train_2929_0011.jpg,2929,2929,test,val,4,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+21,images/train/2929/train_2929_0003.jpg,images/val/2929/train_2929_0011.jpg,2929,2929,train,val,4,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+22,images/train/2929/train_2929_0005.jpg,images/val/2929/train_2929_0002.jpg,2929,2929,train,val,3,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+23,images/train/2929/train_2929_0007.jpg,images/test/8424/test_8424_0006.jpg,2929,8424,train,test,4,retain_distinct,Distinct SKU imagery on visual review
+24,images/train/2929/train_2929_0021.jpg,images/val/2929/train_2929_0002.jpg,2929,2929,train,val,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+25,images/train/2929/train_2929_0021.jpg,images/val/2929/train_2929_0011.jpg,2929,2929,train,val,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+26,images/train/2937/train_2937_0002.jpg,images/val/2937/train_2937_0012.jpg,2937,2937,train,val,4,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+27,images/train/2937/train_2937_0002.jpg,images/test/8424/test_8424_0006.jpg,2937,8424,train,test,2,retain_distinct,Distinct SKU imagery on visual review
+28,images/train/2937/train_2937_0041.jpg,images/val/2937/train_2937_0040.jpg,2937,2937,train,val,2,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+29,images/val/2937/train_2937_0012.jpg,images/train/7964/train_7964_0002.jpg,2937,7964,val,train,5,retain_distinct,Distinct SKU imagery on visual review
+30,images/val/2937/train_2937_0012.jpg,images/test/8424/test_8424_0006.jpg,2937,8424,val,test,2,retain_distinct,Distinct SKU imagery on visual review
+31,images/val/2937/train_2937_0012.jpg,images/train/8424/train_8424_0004.jpg,2937,8424,val,train,2,retain_distinct,Distinct SKU imagery on visual review
+32,images/test/7592/test_7592_0001.jpg,images/train/7592/train_7592_0014.jpg,7592,7592,test,train,1,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+33,images/test/7592/test_7592_0002.jpg,images/train/7592/train_7592_0007.jpg,7592,7592,test,train,0,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+34,images/test/7592/test_7592_0003.jpg,images/train/7592/train_7592_0019.jpg,7592,7592,test,train,0,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+35,images/test/7592/test_7592_0004.jpg,images/train/7592/train_7592_0003.jpg,7592,7592,test,train,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+36,images/test/7592/test_7592_0004.jpg,images/train/7592/train_7592_0009.jpg,7592,7592,test,train,1,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+37,images/test/7592/test_7592_0005.jpg,images/train/7592/train_7592_0022.jpg,7592,7592,test,train,4,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+38,images/train/7592/train_7592_0006.jpg,images/val/7592/train_7592_0001.jpg,7592,7592,train,val,1,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+39,images/train/7592/train_7592_0010.jpg,images/val/7592/train_7592_0008.jpg,7592,7592,train,val,0,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+40,images/train/7592/train_7592_0010.jpg,images/val/7592/train_7592_0013.jpg,7592,7592,train,val,3,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+41,images/test/7964/test_7964_0002.jpg,images/train/7964/train_7964_0001.jpg,7964,7964,test,train,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+42,images/test/7964/test_7964_0004.jpg,images/train/7964/train_7964_0008.jpg,7964,7964,test,train,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+43,images/test/7964/test_7964_0004.jpg,images/train/7964/train_7964_0011.jpg,7964,7964,test,train,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+44,images/test/7964/test_7964_0004.jpg,images/val/7964/train_7964_0010.jpg,7964,7964,test,val,4,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+45,images/test/7964/test_7964_0005.jpg,images/val/7964/train_7964_0021.jpg,7964,7964,test,val,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+46,images/test/7964/test_7964_0005.jpg,images/train/8627/train_8627_0016.jpg,7964,8627,test,train,4,retain_distinct,Distinct SKU imagery on visual review
+47,images/test/7964/test_7964_0006.jpg,images/val/7964/train_7964_0021.jpg,7964,7964,test,val,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+48,images/test/7964/test_7964_0006.jpg,images/train/8627/train_8627_0016.jpg,7964,8627,test,train,4,retain_distinct,Distinct SKU imagery on visual review
+49,images/train/7964/train_7964_0002.jpg,images/test/8424/test_8424_0006.jpg,7964,8424,train,test,5,retain_distinct,Distinct SKU imagery on visual review
+50,images/train/7964/train_7964_0008.jpg,images/val/7964/train_7964_0004.jpg,7964,7964,train,val,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+51,images/train/7964/train_7964_0011.jpg,images/val/7964/train_7964_0010.jpg,7964,7964,train,val,5,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+52,images/train/7964/train_7964_0015.jpg,images/val/7964/train_7964_0021.jpg,7964,7964,train,val,1,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+53,images/test/8424/test_8424_0006.jpg,images/train/8424/train_8424_0004.jpg,8424,8424,test,train,0,retain_distinct,Separate lipstick and packaging images
+54,images/train/8424/train_8424_0004.jpg,images/test/8627/test_8627_0003.jpg,8424,8627,train,test,5,retain_distinct,Distinct SKU imagery on visual review
+55,images/test/8627/test_8627_0002.jpg,images/train/8627/train_8627_0008.jpg,8627,8627,test,train,0,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
+56,images/test/8627/test_8627_0002.jpg,images/train/8627/train_8627_0009.jpg,8627,8627,test,train,3,conservative_group,"Same-SKU visual candidate; conservative sensitivity exclusion, not confirmed duplicate"
