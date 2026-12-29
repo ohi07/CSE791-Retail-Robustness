@@ -1,0 +1,4 @@
+seed,basic_accuracy_pct,generic_accuracy_pct,targeted_accuracy_pct,targeted_minus_generic_pp,targeted_minus_basic_pp
+2030,64.8148,75.9259,83.3333,7.4074,18.5185
+2031,66.6667,77.7778,88.8889,11.1111,22.2222
+2032,83.3333,77.7778,83.3333,5.5555,0.0

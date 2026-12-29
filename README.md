@@ -5,7 +5,7 @@
 
 **Research topic:** Evaluating Targeted Data Augmentation for Robust Retail Product Classification Under Image Degradation.
 
-This repository documents an MSc CSE791 empirical pilot comparing three training-time augmentation policies for fine-grained retail SKU recognition. The fixed classifier is **ImageNet-pretrained EfficientNet-B0**. Current results are **validation-only and preliminary**, not final held-out test findings.
+This repository documents an MSc CSE791 empirical pilot comparing three training-time augmentation policies for fine-grained retail SKU recognition. The fixed classifier is **ImageNet-pretrained EfficientNet-B0**. Historical CUDA and Mac experiments are validation-only; the additional frozen conservative MPS protocol has completed its held-out test evaluation.
 
 ## Research questions
 
@@ -22,7 +22,7 @@ This repository documents an MSc CSE791 empirical pilot comparing three training
 - Verified zero remaining exact-pixel duplicate groups and no original-test split contamination. Near-duplicates and identity consistency have **not** been comprehensively audited.
 - Nine SKU IDs: `2885, 2929, 2937, 7378, 7488, 7592, 7964, 8424, 8627`.
 - Selected samples span **cosmetics, necklaces, and handbags**. They are **not a packaged-grocery-only benchmark**.
-- Official test data (6 images per class) remains unused in the reported nine runs.
+- Official test data (6 images per class) remained unused in historical validation runs; it was evaluated once using the nine frozen strict MPS checkpoints.
 
 ## Experimental protocol
 
@@ -49,6 +49,17 @@ Targeted augmentation improves severe-blur validation accuracy by **12.06 percen
 
 Raw summary: [results/summary_all_severities.csv](results/summary_all_severities.csv).
 
+## Final held-out findings (conservative MPS protocol)
+
+| Condition | Basic | Generic | Targeted |
+| --- | ---: | ---: | ---: |
+| Clean | **94.44 ± 1.85** | 88.27 ± 4.66 | 90.12 ± 1.07 |
+| Severe blur | 71.60 ± 10.20 | 77.16 ± 1.07 | **85.19 ± 3.21** |
+| Severe low light | 91.98 ± 3.85 | 88.89 ± 3.21 | **92.59 ± 0.00** |
+| Severe occlusion | 83.95 ± 15.08 | 87.04 ± 8.49 | **87.65 ± 5.95** |
+
+Accuracy (%) mean ± sample SD across 3 fixed MPS seeds; 54 shared test images, 10 conditions per seed. Primary endpoint: +8.02 percentage points targeted versus generic severe blur (positive in all three seeds). These are descriptive outcomes, not statistical significance. Full verified predictions and metrics: [results/final_test](results/final_test/README.md).
+
 ## Project status (updated 29 December 2026)
 
 - [x] Literature review and question definition (draft)
@@ -61,13 +72,13 @@ Raw summary: [results/summary_all_severities.csv](results/summary_all_severities
 - [x] Execute conservative sensitivity protocol (9 MPS validation runs)
 - [ ] Complete broader label/capture review
 - [ ] Confirm degradation severities against real mobile-camera conditions
-- [ ] Freeze experiment protocol and perform single final test evaluation
+- [x] Freeze experiment protocol and perform single final test evaluation
 - [ ] Expand to a coherent, larger SKU sample and/or real-world smartphone images
 - [ ] Final ACM manuscript and release review
 
 ## Additional analysis (29 December 2026)
 
-The [Apple MPS validation records](results/apple_mps_2030/README.md) replicate the severe-blur advantage at seed 2030, separately from the CUDA three-seed summary. The [conservative near-duplicate sensitivity protocol](docs/STRICT_PILOT.md) documents 56 cross-split image-pair candidates and an additional 28 planned development exclusions; the strict variant preserves all 54 official test images. Strict training is complete: [nine conservative MPS validation runs](results/apple_mps_strict/README.md). The [frozen test protocol](docs/FINAL_TEST_PROTOCOL.md) is ready; final test evaluation is pending. No claim of complete near-duplicate or capture-session independence is made.
+The [Apple MPS validation records](results/apple_mps_2030/README.md) replicate the severe-blur advantage at seed 2030, separately from the CUDA three-seed summary. The [conservative near-duplicate sensitivity protocol](docs/STRICT_PILOT.md) documents 56 cross-split image-pair candidates and an additional 28 planned development exclusions; the strict variant preserves all 54 official test images. Strict training is complete: [nine conservative MPS validation runs](results/apple_mps_strict/README.md). The [frozen test protocol](docs/FINAL_TEST_PROTOCOL.md) was executed on all nine checkpoints with no retraining. See [final held-out results](results/final_test/README.md). No claim of complete near-duplicate or capture-session independence is made.
 
 ## Apple Silicon (M1/M2/M3/M4)
 
@@ -83,7 +94,7 @@ Products-10K images are not redistributed in this repository; access the source 
 
 ## Scope and limitations
 
-This is a **fixed small-subset retail SKU pilot**, not an FMCG or full Products-10K benchmark. Test-set performance and robust statistical superiority have not been established. The three random-seed training outcomes share one fixed validation split; there is substantial uncertainty due to sample size and class selection.
+This is a **fixed small-subset retail SKU pilot**, not an FMCG or full Products-10K benchmark. Held-out test performance is measured on the 54 reserved images, but statistical superiority and broad real-world generalization are not established. The three random-seed training outcomes share one fixed validation split; there is substantial uncertainty due to sample size and class selection.
 
 ## Researcher
 

@@ -1,0 +1,112 @@
+[
+  {
+    "policy": "basic",
+    "seed": 2031,
+    "best_epoch": 6,
+    "split": "test",
+    "condition": "clean",
+    "severity": 0,
+    "accuracy": 0.925926,
+    "macro_f1": 0.923517,
+    "n": 54
+  },
+  {
+    "policy": "basic",
+    "seed": 2031,
+    "best_epoch": 6,
+    "split": "test",
+    "condition": "blur",
+    "severity": 1,
+    "accuracy": 0.925926,
+    "macro_f1": 0.923517,
+    "n": 54
+  },
+  {
+    "policy": "basic",
+    "seed": 2031,
+    "best_epoch": 6,
+    "split": "test",
+    "condition": "blur",
+    "severity": 2,
+    "accuracy": 0.851852,
+    "macro_f1": 0.841473,
+    "n": 54
+  },
+  {
+    "policy": "basic",
+    "seed": 2031,
+    "best_epoch": 6,
+    "split": "test",
+    "condition": "blur",
+    "severity": 3,
+    "accuracy": 0.666667,
+    "macro_f1": 0.661681,
+    "n": 54
+  },
+  {
+    "policy": "basic",
+    "seed": 2031,
+    "best_epoch": 6,
+    "split": "test",
+    "condition": "low_light",
+    "severity": 1,
+    "accuracy": 0.888889,
+    "macro_f1": 0.881929,
+    "n": 54
+  },
+  {
+    "policy": "basic",
+    "seed": 2031,
+    "best_epoch": 6,
+    "split": "test",
+    "condition": "low_light",
+    "severity": 2,
+    "accuracy": 0.851852,
+    "macro_f1": 0.838936,
+    "n": 54
+  },
+  {
+    "policy": "basic",
+    "seed": 2031,
+    "best_epoch": 6,
+    "split": "test",
+    "condition": "low_light",
+    "severity": 3,
+    "accuracy": 0.962963,
+    "macro_f1": 0.960684,
+    "n": 54
+  },
+  {
+    "policy": "basic",
+    "seed": 2031,
+    "best_epoch": 6,
+    "split": "test",
+    "condition": "occlusion",
+    "severity": 1,
+    "accuracy": 0.907407,
+    "macro_f1": 0.90407,
+    "n": 54
+  },
+  {
+    "policy": "basic",
+    "seed": 2031,
+    "best_epoch": 6,
+    "split": "test",
+    "condition": "occlusion",
+    "severity": 2,
+    "accuracy": 0.851852,
+    "macro_f1": 0.83165,
+    "n": 54
+  },
+  {
+    "policy": "basic",
+    "seed": 2031,
+    "best_epoch": 6,
+    "split": "test",
+    "condition": "occlusion",
+    "severity": 3,
+    "accuracy": 0.666667,
+    "macro_f1": 0.655745,
+    "n": 54
+  }
+]

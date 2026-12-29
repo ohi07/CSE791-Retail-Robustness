@@ -1,0 +1,61 @@
+{
+  "utc": "2026-12-29T13:18:38.728422+00:00",
+  "device": "mps",
+  "test_images": 54,
+  "conditions": 10,
+  "training": false,
+  "freeze": {
+    "models": [
+      "basic",
+      "generic",
+      "targeted"
+    ],
+    "seeds": [
+      2030,
+      2031,
+      2032
+    ],
+    "test_images": 54,
+    "batch_size": 8,
+    "primary_endpoint": "Severe blur accuracy: targeted minus generic (percentage points), across fixed three seeds",
+    "checkpoints": {
+      "basic/2030": {
+        "sha256": "f9fe64e1d08f53dc727f702a59ceb962262d139ff1f0c8304c7756b4b6b52330",
+        "config_sha256": "f70f2dc6f09b73f27b1b57a5f58563c321b1964e040fcc99be94c12d17ab37df"
+      },
+      "basic/2031": {
+        "sha256": "7ddd1db138b321e1d584bd1667830662909e46c47a1d43bf32f6620423fbca8e",
+        "config_sha256": "1779135cc3c9e81a29d0a6cdbe60682986a4821bc2a79be5fac67250f66a3e1b"
+      },
+      "basic/2032": {
+        "sha256": "2a6dc9a9b2adb384725b171bf10b751090f693dba50d47589e0b3a17e9e4f4b1",
+        "config_sha256": "698b68d798bc0defe646b99aa3752d9c50ee9001452016c8ae36ec0369caaade"
+      },
+      "generic/2030": {
+        "sha256": "7f9147763579cfadc3b7da6f8eb27d552c20ade9c9d6e102d0ad396993a56033",
+        "config_sha256": "e03bab8c8fd362ca305ee0c6f4e42935e92481dab4f931c8d3d78af2e4d1556f"
+      },
+      "generic/2031": {
+        "sha256": "02ad36db84744e5dec75b2548f566c24a0eada925c8781da3fcc07fb0157a3be",
+        "config_sha256": "0b398cf33c72543bce7734d971648c24bb21308c8df0e812a78d887380f76f46"
+      },
+      "generic/2032": {
+        "sha256": "8e8445255b4442f64c372ef503b879d9220ceb9a620d911cb011c78c522f6e4f",
+        "config_sha256": "dea3e99657ef09d24ebeb50c8fdd8f1ccc3338962a191d2466664fcbb7749061"
+      },
+      "targeted/2030": {
+        "sha256": "78b951c84bf836301c50490ff990f5d8f791a9aa6f6d11af175608e0fc3b6cca",
+        "config_sha256": "667b1a2b08c9a07635fda61d471e425fe90a445d293a38f8bbc24cbd108c0ed9"
+      },
+      "targeted/2031": {
+        "sha256": "40760b53bb938c8bc1625a58e68ea265781f96ec0c678ae1d0a70c4d8facc500",
+        "config_sha256": "4cd668c71ce3327ed9eca80263d82497554448da7f6ce9db324401eb7396c618"
+      },
+      "targeted/2032": {
+        "sha256": "c84f582d5573bdddc9f81343bc15fe250577fe018fae2e2f50825d037b197397",
+        "config_sha256": "e0bb002ed4fbb6b133d086f2c8a1dfc3ef1493d61a4525fcdedc8463a53e8ff8"
+      }
+    }
+  },
+  "torch": "2.16.0"
+}

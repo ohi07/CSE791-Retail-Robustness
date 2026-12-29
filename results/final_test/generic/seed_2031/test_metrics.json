@@ -1,0 +1,112 @@
+[
+  {
+    "policy": "generic",
+    "seed": 2031,
+    "best_epoch": 3,
+    "split": "test",
+    "condition": "clean",
+    "severity": 0,
+    "accuracy": 0.833333,
+    "macro_f1": 0.821178,
+    "n": 54
+  },
+  {
+    "policy": "generic",
+    "seed": 2031,
+    "best_epoch": 3,
+    "split": "test",
+    "condition": "blur",
+    "severity": 1,
+    "accuracy": 0.851852,
+    "macro_f1": 0.838909,
+    "n": 54
+  },
+  {
+    "policy": "generic",
+    "seed": 2031,
+    "best_epoch": 3,
+    "split": "test",
+    "condition": "blur",
+    "severity": 2,
+    "accuracy": 0.87037,
+    "macro_f1": 0.863951,
+    "n": 54
+  },
+  {
+    "policy": "generic",
+    "seed": 2031,
+    "best_epoch": 3,
+    "split": "test",
+    "condition": "blur",
+    "severity": 3,
+    "accuracy": 0.777778,
+    "macro_f1": 0.756227,
+    "n": 54
+  },
+  {
+    "policy": "generic",
+    "seed": 2031,
+    "best_epoch": 3,
+    "split": "test",
+    "condition": "low_light",
+    "severity": 1,
+    "accuracy": 0.833333,
+    "macro_f1": 0.821178,
+    "n": 54
+  },
+  {
+    "policy": "generic",
+    "seed": 2031,
+    "best_epoch": 3,
+    "split": "test",
+    "condition": "low_light",
+    "severity": 2,
+    "accuracy": 0.888889,
+    "macro_f1": 0.883997,
+    "n": 54
+  },
+  {
+    "policy": "generic",
+    "seed": 2031,
+    "best_epoch": 3,
+    "split": "test",
+    "condition": "low_light",
+    "severity": 3,
+    "accuracy": 0.907407,
+    "macro_f1": 0.902646,
+    "n": 54
+  },
+  {
+    "policy": "generic",
+    "seed": 2031,
+    "best_epoch": 3,
+    "split": "test",
+    "condition": "occlusion",
+    "severity": 1,
+    "accuracy": 0.851852,
+    "macro_f1": 0.843305,
+    "n": 54
+  },
+  {
+    "policy": "generic",
+    "seed": 2031,
+    "best_epoch": 3,
+    "split": "test",
+    "condition": "occlusion",
+    "severity": 2,
+    "accuracy": 0.814815,
+    "macro_f1": 0.795713,
+    "n": 54
+  },
+  {
+    "policy": "generic",
+    "seed": 2031,
+    "best_epoch": 3,
+    "split": "test",
+    "condition": "occlusion",
+    "severity": 3,
+    "accuracy": 0.777778,
+    "macro_f1": 0.74226,
+    "n": 54
+  }
+]
