@@ -1,4 +1,23 @@
-# Research Progress
+# Research work log
+
+## 29 December 2026 | Apple Silicon and final evaluation
+
+| Stage | Work completed | Evidence |
+| --- | --- | --- |
+| Environment | Checked native arm64 Python and a tensor operation on MPS | [Both setups](ENVIRONMENTS.md) |
+| S2 to S4 | Audited 734 images, removed 148 records and verified 586 retained images | [Cleaning logs](../results/apple_mps_2030/logs/) |
+| S5 | Checked one Basic epoch, batch four, seed 2030 | [Smoke run](../results/apple_mps_smoke/basic/seed_2030/) |
+| S6 | Compared three policies on 105 validation images | [MPS replication](../results/apple_mps_2030/) |
+| S7 | Reviewed 56 candidate pairs, grouped 46 conservatively and retained ten as distinct | [Decision table](../dataset_metadata/near_duplicate_audit/pair_decisions.csv) |
+| S8 | Excluded 23 training and five validation images while retaining all 54 test photos | [Strict preparation](../results/apple_mps_strict/logs/S8_strict_dataset.log) |
+| S9 | Trained nine models for eight epochs each on the strict split | [Training logs](../results/apple_mps_strict/logs/) |
+| Freeze | Fixed the primary comparison and nine checkpoint identities | [Protocol record](strict_test_freeze.json) |
+| S11 | Evaluated 54 images in ten conditions per checkpoint | [Evaluation log](../results/final_test/logs/S11_Final_Test_Evaluation.log) |
+| Analysis | Recomputed all 90 test scores from 4,860 predictions and combined the 169 recorded epochs across both platforms | [Findings and downloadable tables](FINDINGS.md) |
+
+The earlier entry below records the validation stage. The final comparison uses the strict MPS checkpoints only.
+
+## 24 November 2026 | CUDA validation
 
 **Recorded date:** 2026-11-24
 

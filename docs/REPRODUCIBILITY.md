@@ -16,18 +16,7 @@ Dataset: `nyris/products10k-v1` (Hugging Face community-hosted mirror, accessed 
 
 ### Model setup and experiment trace
 
-The original run scripts on the group's computer must be copied **unchanged** to `src/`. No code was recreated from the logged numerical results. For the documented experiments:
-
-```cmd
-.venv\Scripts\python.exe check_gpu.py
-.venv\Scripts\python.exe verify_pilot.py
-
-.venv\Scripts\python.exe train_pilot.py --data local_pilot_clean --policy basic --epochs 8 --batch-size 16 --seed 2026 --out ..\results\group09
-.venv\Scripts\python.exe train_pilot.py --data local_pilot_clean --policy generic --epochs 8 --batch-size 16 --seed 2026 --out ..\results\group09
-.venv\Scripts\python.exe train_pilot.py --data local_pilot_clean --policy targeted --epochs 8 --batch-size 16 --seed 2026 --out ..\results\group09
-```
-
-Repeat each command with `--seed 2027` and `--seed 2028`. Check that all nine configs share an identical cleaned manifest, fixed model settings, and source distribution. If the source code differs from the above protocol, the actual source code and run configs take precedence.
+Use the [Windows and macOS instructions](ENVIRONMENTS.md) from the repository root. The remaining notes describe the historical CUDA runs.
 
 - Architecture: EfficientNet-B0 (pretrained ImageNet weights); cross-entropy classification.
 - Model selection: validation macro-F1. Final reported validation uses selected checkpoint and the same 105 val images.
@@ -68,5 +57,4 @@ paper/references.bib
 2. Do not publish original images, weights, caches, absolute filesystem layout, or downloaded papers without redistribution rights.
 3. Ensure model source matches original validation metrics rather than regenerated or revised code.
 4. Keep `best.pt` locally; optionally release via a separately licensed, documented model release later.
-5. Verify plots and tables come from recorded metrics, and label results **validation-only**.
-6. Before the final paper, complete manual label inspection and near-duplicate checks, freeze protocol, and evaluate the official test set once.
+5. Label historical validation and frozen test results separately. The [work log](PROGRESS_LOG.md) records the completed test and the [findings](FINDINGS.md) describe remaining limitations.
