@@ -36,3 +36,6 @@ huggingface/
 *.tmp
 .DS_Store
 Thumbs.db
+
+# Local Mac experiment outputs (review metrics before committing)
+results_mac*/
